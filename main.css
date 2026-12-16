@@ -1,0 +1,11 @@
+body{
+    background-image: url(arara-colorida-trazendo-beleza-no-pantanal-brasil.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+}
+div{
+    color: rgb(0, 0, 0);
+}
+
